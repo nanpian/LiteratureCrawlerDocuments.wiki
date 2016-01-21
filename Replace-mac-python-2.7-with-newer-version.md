@@ -34,19 +34,25 @@ sudo rm /usr/bin/python-config
 
 2) 建立新的链接
 
-sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.3/bin/pydoc3.3 /usr/bin/pydoc
-sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.3/bin/python3.3 /usr/bin/python
-sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.3/bin/pythonw3.3 /usr/bin/pythonw
-sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.3/bin/python3.3m-config /usr/bin/python-config
+sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.4/bin/pydoc3.4  /usr/bin/pydoc
+sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.4/bin/python3.4 /usr/bin/python
+sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.4/bin/pythonw3.4 /usr/bin/pythonw(3.4好像没有这一项)
+sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.4/bin/python3.4m-config /usr/bin/python-config
 
 最后，更新一下.bash_profile文件
 
-cd ~ vim .bash_profile (只要能编辑就行) 插入新的Python路径
+cd ~ 
+vim .bash_profile (只要能编辑就行) 插入新的Python路径
 
 # Setting PATH for Python 3.3
 
 # The orginal version is saved in .bash_profile.pysave
-PATH="/System/Library/Frameworks/Python.framework/Versions/3.3/bin:${PATH}"
+PATH="/System/Library/Frameworks/Python.framework/Versions/3.4/bin:${PATH}"
 export PATH
 
 打开命令行，输入python，如下：
+$ python
+Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 19 2015, 20:38:52) 
+[GCC 4.2.1 (Apple Inc. build 5666) (dot 3)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
