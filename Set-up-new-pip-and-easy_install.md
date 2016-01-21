@@ -12,6 +12,7 @@ easy_install 脚本安装之后，最好打开看一下 python解释器的定义
 pip比easy_install要好用很多，最大优点是支持卸载。它的安装依赖于setuptools,必须先装easy_install
 
 curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+Notice that you need to run Sudo su to enter sh mode!!!!!!
 [sudo] python get-pip.py
 
 
