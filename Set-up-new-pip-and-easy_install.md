@@ -24,3 +24,5 @@ python for mac website.
 https://www.python.org/downloads/mac-osx/
 
 sudo chmod 777 /System/Library/Frameworks/Python.framework/Versions/3.3/bin
+
+用cd命令进到setup.py所在的目录执行python setup.py install
