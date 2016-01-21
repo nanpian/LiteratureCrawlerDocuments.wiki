@@ -35,3 +35,5 @@ fdsfdeMacBook-Pro:Current fdsfs$ ls
 Headers		Python		Resources	bin		ez_setup.py	include		lib		share
 fsdfdsfdeMacBook-Pro:Current fdsf$ sudo python ez_setup.py 
 Downloading https://pypi.python.org/packages/source/s/setuptools/setuptools-19.4.zip
+
+sudo ln -s /System/Library/Frameworks/Python.framework/Versions/3.3/bin/easy_install-3.3   /usr/bin/easy_install
