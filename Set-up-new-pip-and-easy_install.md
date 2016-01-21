@@ -22,3 +22,5 @@ Python 3.4.4
 
 python for mac website.
 https://www.python.org/downloads/mac-osx/
+
+sudo chmod 777 /System/Library/Frameworks/Python.framework/Versions/3.3/bin
