@@ -26,3 +26,12 @@ https://www.python.org/downloads/mac-osx/
 sudo chmod 777 /System/Library/Frameworks/Python.framework/Versions/3.3/bin
 
 用cd命令进到setup.py所在的目录执行python setup.py install
+
+sdfsdeMacBook-Pro:Current fsdfsdf$ sudo curl -O https://bootstrap.pypa.io/ez_setup.py 
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 12059  100 12059    0     0   3608      0  0:00:03  0:00:03 --:--:--  3609
+fdsfdeMacBook-Pro:Current fdsfs$ ls
+Headers		Python		Resources	bin		ez_setup.py	include		lib		share
+fsdfdsfdeMacBook-Pro:Current fdsf$ sudo python ez_setup.py 
+Downloading https://pypi.python.org/packages/source/s/setuptools/setuptools-19.4.zip
