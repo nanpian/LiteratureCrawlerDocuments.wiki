@@ -13,6 +13,7 @@ pip比easy_install要好用很多，最大优点是支持卸载。它的安装�
 
 curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 Notice that you need to run Sudo su to enter sh mode!!!!!!
+sudo chmod -R 777 /System/Library/Frameworks/Python.framework/Versions/3.3/lib/python3.3/site-packages/
 [sudo] python get-pip.py
 
 
