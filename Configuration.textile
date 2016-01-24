@@ -12,6 +12,7 @@ sudo docker run -d -p 5000:5000 -v /opt/pyspider:/opt/pyspider binux/pyspider:ma
 
 
 具体配置启动Docker步骤
+首先brew install boot2docker
 在安装完毕后boot2docker后，就可以直接使用boot2docerk这个client command来操作vm中Images了。
 1、boot2docker init 命令进行初始化
 从日志可以看出，初始化的过程是下载一个boot2docer.iso，然后会用ssh生成用于docker的ssh的公钥和私钥对，用于远程。
